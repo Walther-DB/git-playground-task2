@@ -26,6 +26,9 @@ The starter repo shipped with a deliberate bug. `matches()` in `lib/store.js` co
 
 The fix is one line: `note.text === term` became `note.text.includes(term)`. All three tests now pass (3 pass, 0 fail). The change is in commit `ff03b90`.
 
+## Quick commit message
+My own quick commit-message draft to compare with Claude I used was: "Stage my changes and commit with a good message in NOTES.md"
+
 ## Things to know
 - The "no results" test passes even when search is broken, so only the other two tests reveal the bug.
 - Search is case-sensitive: "Milk" will not find "buy milk". The tests do not ask for this to change.
