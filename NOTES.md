@@ -18,6 +18,9 @@ A tiny command-line notes tool (`notes-cli`, MIT licence, no dependencies). It i
 
 Run the tests with `npm test`.
 
+## Expected results
+Claude will comment with a fix and the diff.
+
 ## The search bug and its fix
 The starter repo shipped with a deliberate bug. `matches()` in `lib/store.js` compared the note text with `===`, so a search only found notes whose text was exactly the search term. Two of the three tests failed because of this.
 
